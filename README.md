@@ -13,12 +13,13 @@
   ├─ LLM 富化（智谱 GLM，新增优先 + 积压断点续跑）
   ├─ 重建静态站点 → 发布到 GitHub Pages
   └─ 导出当日推送候选（data/daily_reports/）
+→ 飞书推送（run_notify --send，卡片含 A/B 类合并简报 + 站点按钮）
 最后：数据库 WAL 合并后强推回 data 分支（持久层，无历史膨胀）
 ```
 
 - **在线站点**：GitHub Pages（仓库 Settings → Pages，部署源为 Actions）
-- **数据持久化**：`data` 分支仅含 `data/policies_live.db`（快照式强推，不滚历史）；`data/raw/` 原始附件不持久化
-- **密钥**：全部经仓库 Secrets 注入（`LLM_API_KEY` 等 6 项），`.env` 不落仓库
+- **数据持久化**：`data` 分支仅含 `data/policies_live.db` + `notification_state.db`（快照式强推，不滚历史）；`data/raw/` 原始附件不持久化
+- **密钥**：全部经仓库 Secrets 注入（LLM 6 项 + 飞书 3 项：`FEISHU_APP_ID`、`FEISHU_APP_SECRET`、`FEISHU_TARGETS_YAML`），`.env` 与目标配置不落仓库
 
 ## 本地开发 / 双轨运行
 
@@ -45,5 +46,6 @@ python -m src.cli daily
 
 - 改运行时间：编辑 `daily.yml` 的 `cron`（UTC 时区）
 - 轮换 LLM Key：仓库 Settings → Secrets → `LLM_API_KEY`
+- 换飞书接收群/凭据：更新 Secrets `FEISHU_TARGETS_YAML`（目标定义）与 `FEISHU_APP_ID`/`FEISHU_APP_SECRET`
 - 手动触发：Actions → daily → Run workflow
 - 数据库重置：删除 `data` 分支，下次运行从空库开始
