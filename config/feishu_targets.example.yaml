@@ -1,0 +1,24 @@
+# 飞书投递目标配置模板（占位符，无真实凭据）。
+#
+# 使用方法：
+#   1. 复制本文件为 config/feishu_targets.local.yaml（该文件已被 .gitignore 排除）；
+#   2. 填入本项目专用的飞书应用凭据与接收目标；
+#   3. 或者不填文件，改用环境变量 FEISHU_APP_ID / FEISHU_APP_SECRET 提供凭据
+#      （环境变量优先于文件）。
+#
+# 安全纪律：
+#   - app_secret 只存在于本地文件或环境变量，绝不提交、打印或写入日志；
+#   - 日志中只出现接收者短指纹，不出现完整 receive_id。
+
+app_id: "cli_aaaaaaaaaaaaaaaa"      # 占位：本项目专用飞书应用 App ID
+app_secret: "REPLACE_WITH_APP_SECRET"  # 占位：本项目专用 App Secret
+
+targets:
+  - id: research-group
+    name: 研究群
+    receive_id_type: chat_id        # chat_id | open_id | user_id | union_id | email
+    receive_id: "oc_REPLACE_WITH_CHAT_ID"   # 占位：群 chat_id
+  # - id: owner
+  #   name: 负责人私发
+  #   receive_id_type: open_id
+  #   receive_id: "ou_REPLACE_WITH_OPEN_ID"

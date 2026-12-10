@@ -1,0 +1,26 @@
+# Local secrets and environment overrides
+.env
+.env.*
+!.env.example
+
+
+# 飞书本地凭据（绝不提交）
+config/feishu_targets.local.yaml
+config/*.local.yaml
+config/*.local.*
+
+# 运行数据（数据库/raw附件/报告/探针/站点，全部可再生；
+# policies_live.db 与 notification_state.db 由 CI 经 data 分支持久化）
+data/
+
+# 运行日志（转git时避免泄漏运行日志）
+logs/
+
+# Python缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 系统杂物
+Thumbs.db
+.DS_Store

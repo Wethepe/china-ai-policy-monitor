@@ -1,0 +1,99 @@
+# 每日全自动运行：抓取 → LLM富化 → 重建静态站 → 发布 GitHub Pages → 数据库回存 data 分支
+# 触发：每日 UTC 04:00（北京时间 12:00，与原 Windows 计划任务一致），支持手动触发
+name: daily
+
+on:
+  schedule:
+    - cron: "0 4 * * *" # UTC 04:00 = 北京时间 12:00
+  workflow_dispatch: {}
+
+permissions:
+  contents: write # 回存数据库到 data 分支
+  pages: write # 发布静态站点
+  id-token: write # Pages 部署令牌
+
+concurrency:
+  group: daily-run
+  cancel-in-progress: false # 不抢占，超时由 timeout-minutes 兜底
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240 # 与本地计划任务的4小时上限一致
+    env:
+      POLICY_DB_PATH: ${{ github.workspace }}/data/policies_live.db
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v4
+
+      - name: 安装 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+          cache: pip
+
+      - name: 安装依赖
+        run: pip install -r requirements.txt
+
+      - name: 写入 .env（密钥来自 Secrets，不落仓库）
+        env:
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+          LLM_INPUT_PRICE_PER_1M: ${{ secrets.LLM_INPUT_PRICE_PER_1M }}
+          LLM_OUTPUT_PRICE_PER_1M: ${{ secrets.LLM_OUTPUT_PRICE_PER_1M }}
+          LLM_CONCURRENCY: ${{ secrets.LLM_CONCURRENCY }}
+        run: |
+          {
+            echo "LLM_BASE_URL=$LLM_BASE_URL"
+            echo "LLM_API_KEY=$LLM_API_KEY"
+            echo "LLM_MODEL=$LLM_MODEL"
+            echo "LLM_INPUT_PRICE_PER_1M=$LLM_INPUT_PRICE_PER_1M"
+            echo "LLM_OUTPUT_PRICE_PER_1M=$LLM_OUTPUT_PRICE_PER_1M"
+            echo "LLM_CONCURRENCY=$LLM_CONCURRENCY"
+          } > .env
+          echo ".env 已生成（含 $(grep -c '=' .env) 项，值不打印）"
+
+      - name: 恢复数据库（data 分支持久层）
+        run: |
+          mkdir -p data
+          if git fetch origin data --depth=1 2>/dev/null; then
+            git show origin/data:data/policies_live.db > data/policies_live.db
+            # 通知状态库可选（避免飞书重复推送的游标）
+            git show origin/data:data/notification_state.db > data/notification_state.db 2>/dev/null \
+              || echo "notification_state.db 不存在，跳过"
+            echo "数据库已恢复：$(du -h data/policies_live.db | cut -f1)"
+          else
+            echo "data 分支不存在，从空库开始（init_db 自动建库）"
+          fi
+
+      - name: 每日运行（扫描→正文→LLM富化→重建站点→推送候选）
+        run: python -m src.cli daily
+
+      - name: 上传站点产物
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: data/policy_site
+
+      - name: 数据库回存 data 分支（WAL合并后强推，无历史膨胀）
+        run: |
+          python - <<'EOF'
+          import sqlite3
+          for p in ("data/policies_live.db", "data/notification_state.db"):
+              try:
+                  c = sqlite3.connect(p)
+                  c.execute("PRAGMA wal_checkpoint(TRUNCATE)")
+                  c.close()
+                  print("checkpoint ok:", p)
+              except Exception as e:
+                  print("skip:", p, e)
+          EOF
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch --orphan data-ci
+          git add -f data/policies_live.db data/notification_state.db
+          git commit -m "db snapshot $(date -u +%Y-%m-%dT%H:%M)Z"
+          git push -f origin HEAD:data
+
+      - name: 部署站点到 GitHub Pages
+        uses: actions/deploy-pages@v4

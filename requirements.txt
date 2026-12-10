@@ -1,0 +1,9 @@
+requests>=2.28
+beautifulsoup4>=4.12
+lxml>=4.9
+PyYAML>=6.0
+openai>=1.30          # LLM分类（OpenAI兼容接口）；无密钥时系统自动TEST MODE
+python-docx>=0.8.11   # DOCX附件解析
+PyMuPDF>=1.23         # PDF解析（fitz）
+schedule>=1.2         # 可选：python -m src.cli schedule 内置定时；也可用系统计划任务
+python-dotenv>=1.0    # .env安全加载（密钥不进代码）

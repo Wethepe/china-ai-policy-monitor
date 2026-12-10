@@ -1,0 +1,30 @@
+# 通知配置（中国AI产业政策监控系统）v2
+# 本文件不含任何凭据；真实凭据放 config/feishu_targets.local.yaml（已被
+# .gitignore 排除）或环境变量 FEISHU_APP_ID / FEISHU_APP_SECRET。
+
+# 普通日报为单张"AI产业政策简报"A/B合并卡片：
+# - 直接展示最多 total 条（A类优先 preferred_a 条、B类 preferred_b 条，
+#   某类不足时名额互补给另一类）；超出部分显示"另有N条正式收录政策"。
+# - 待确认候选与采集异常不进入普通日报（保留在数据库与前端数据状态页）。
+# 旧字段 pending / anomaly（v1四卡模式的条数上限）不再用于普通日报，仅向后兼容。
+card_limits:
+  total: 5
+  preferred_a: 3
+  preferred_b: 2
+  # 以下为v1遗留，普通日报已不使用：
+  # pending: 6
+  # anomaly: 10
+
+# 政策阅读站点地址：渲染为卡片底部唯一主按钮"打开AI产业政策简报"（{base}/#/）。
+# 当前为本机局域网地址（10.253.214.135，办公室网络内可访问）：
+# - 前提1：本机运行预览服务器：python -m http.server 8080 --directory data/policy_site
+#   （默认仅绑127.0.0.1；局域网访问需绑定0.0.0.0：
+#    python -m http.server 8080 --bind 0.0.0.0 --directory data/policy_site）
+# - 前提2：Windows防火墙放行8080入站（首次启动会弹窗允许）。
+# - IP由DHCP分配可能变化；换网络/重启后需用 ipconfig 复核并更新此处。
+# - 将来部署到公网/内网服务器后，替换为固定域名即可。
+site_base_url: "http://10.253.214.135:8080"
+
+# 政策数据库与通知状态库（通知状态独立记账，绝不写政策库）
+db_path: data/policies_live.db
+state_db: data/notification_state.db

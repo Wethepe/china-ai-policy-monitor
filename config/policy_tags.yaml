@@ -1,0 +1,171 @@
+# 受控核心标签词表 + 别名表（LLM富化专用，第十三轮之后引入）
+#
+# 规则：
+# - LLM只能从 canonical 标签中选择；输出其他标签会被归一化或拒绝；
+# - aliases 用于把模型输出的常见变体归一化到 canonical；
+# - evidence_required: 标签必须能在正文（或其别名）中找到文字支持才允许入库；
+# - 新增/修改标签只需改本文件，不需要改核心Python代码。
+version: 1
+updated: '2026-10-23'
+tags:
+  # ---- 技术类 ----
+  - canonical: 大模型
+    category: tech
+    aliases: [通用大模型, 基础大模型, 预训练大模型, 大语言模型, LLM, 通用人工智能模型]
+  - canonical: 生成式人工智能
+    category: tech
+    aliases: [生成式AI, AIGC, 生成式智能]
+  - canonical: 多模态
+    category: tech
+    aliases: [多模态大模型, 多模态技术]
+  - canonical: 智能体
+    category: tech
+    aliases: [AI智能体, Agent, 智能体应用, 自主智能体]
+  - canonical: 具身智能
+    category: tech
+    aliases: [embodied intelligence, 具身智能机器人, 人形机器人]
+  - canonical: 世界模型
+    category: tech
+    aliases: [世界大模型]
+  - canonical: AI芯片
+    category: tech
+    aliases: [人工智能芯片, 智能芯片, 国产AI芯片]
+  - canonical: GPU
+    category: tech
+    aliases: [图形处理器, 智算卡, GPU算力卡]
+  - canonical: NPU
+    category: tech
+    aliases: [神经网络处理器, 神经网络芯片]
+  - canonical: 核心算法
+    category: tech
+    aliases: [基础算法, 关键算法, 算法攻关]
+  # ---- 基础设施类 ----
+  - canonical: 智算中心
+    category: infra
+    aliases: [人工智能计算中心, 智能计算中心, 算力中心]
+  - canonical: 智能算力
+    category: infra
+    aliases: [智算, AI算力, 人工智能算力]
+  - canonical: 算力网络
+    category: infra
+    aliases: [算网, 算力互联网, 超算互联网]
+  - canonical: 算力调度
+    category: infra
+    aliases: [算力统筹, 算力协同调度]
+  - canonical: 算力服务
+    category: infra
+    aliases: [算力运营, 算力服务平台]
+  - canonical: 算力券
+    category: infra
+    aliases: [训力券, 智算券, 算力补贴券]
+  - canonical: 训练算力
+    category: infra
+    aliases: [训练用算力, 训练集群, 万卡集群]
+  - canonical: 推理算力
+    category: infra
+    aliases: [推理服务算力, 推理集群]
+  # ---- 政策工具类 ----
+  - canonical: 财政补贴
+    category: instrument
+    aliases: [财政支持, 资金补贴, 补助, 专项资金支持]
+  - canonical: 产业基金
+    category: instrument
+    aliases: [产业投资基金, AI产业基金, 人工智能产业基金]
+  - canonical: 政府引导基金
+    category: instrument
+    aliases: [引导基金, 政府投资基金]
+  - canonical: 创业投资
+    category: instrument
+    aliases: [创投, 创投基金, 天使投资]
+  - canonical: 科技信贷
+    category: instrument
+    aliases: [科技贷款, 知识产权质押融资, 知识质押融资]
+  - canonical: 再贷款
+    category: instrument
+    aliases: [科技创新再贷款, 技术改造再贷款, 支小再贷款]
+  - canonical: 科技创新债券
+    category: instrument
+    aliases: [科创债, 科技债, 创新债券]
+  - canonical: 融资担保
+    category: instrument
+    aliases: [担保支持, 科技担保, 融资增信]
+  - canonical: 贷款贴息
+    category: instrument
+    aliases: [贴息, 利息补贴]
+  - canonical: 风险补偿
+    category: instrument
+    aliases: [风险分担, 风险补偿池]
+  - canonical: 政府采购
+    category: instrument
+    aliases: [首台套采购, 政府采购支持]
+  - canonical: 项目申报
+    category: instrument
+    aliases: [申报指南, 项目立项, 申报通知]
+  - canonical: 试点示范
+    category: instrument
+    aliases: [应用试点, 示范应用, 试点城市, 先行区]
+  # ---- 数据与治理类 ----
+  - canonical: 训练数据集
+    category: governance
+    aliases: [高质量数据集, 训练语料, 语料库, 行业数据集]
+  - canonical: 数据标注
+    category: governance
+    aliases: [标注产业, 高质量标注]
+  - canonical: 数据流通
+    category: governance
+    aliases: [数据交易, 数据要素市场, 数据开放共享]
+  - canonical: 算法备案
+    category: governance
+    aliases: [算法登记, 深度合成服务算法备案]
+  - canonical: 模型备案
+    category: governance
+    aliases: [生成式人工智能服务备案, 大模型备案]
+  - canonical: 内容标识
+    category: governance
+    aliases: [合成内容标识, AI生成内容标识, 溯源标识]
+  - canonical: 深度合成
+    category: governance
+    aliases: [深度合成服务, 深度合成技术]
+  - canonical: 安全评估
+    category: governance
+    aliases: [安全评测, 风险评估, 合规评估]
+  - canonical: 模型安全
+    category: governance
+    aliases: [AI安全, 人工智能安全, 安全治理]
+  - canonical: 可信AI
+    category: governance
+    aliases: [可信人工智能, 可信赖AI]
+  # ---- 应用行业类 ----
+  - canonical: 智能制造
+    category: application
+    aliases: [AI+制造, 人工智能+制造, 工业智能, 智能工厂]
+  - canonical: AI+金融
+    category: application
+    aliases: [智能金融, 金融科技应用]
+  - canonical: AI+医疗
+    category: application
+    aliases: [智慧医疗, 人工智能+医疗, 医疗大模型]
+  - canonical: AI+教育
+    category: application
+    aliases: [智慧教育, 人工智能+教育, 教育大模型]
+  - canonical: AI+政务
+    category: application
+    aliases: [智慧政务, 数字政务, 政务大模型]
+  - canonical: AI+农业
+    category: application
+    aliases: [智慧农业, 人工智能+农业]
+  - canonical: AI+交通
+    category: application
+    aliases: [智能交通, 智慧交通, 自动驾驶, 无人驾驶, 智能网联]
+  - canonical: AI+能源
+    category: application
+    aliases: [智慧能源, 智能电网]
+  - canonical: AI+科研
+    category: application
+    aliases: [科研大模型, AI for Science, 科学智能]
+  - canonical: 应用场景
+    category: application
+    aliases: [场景开放, 场景应用, 典型应用场景]
+  - canonical: 行业大模型
+    category: application
+    aliases: [垂直领域大模型, 垂域大模型, 领域大模型]

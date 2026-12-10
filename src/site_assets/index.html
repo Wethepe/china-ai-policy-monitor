@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI产业政策简报 · 中国AI产业政策监控系统</title>
+<link rel="stylesheet" href="style.css?v=15">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark">政</span>
+      <span class="brand-text">
+        <span class="brand-title">AI产业政策简报</span>
+        <span class="brand-sub">中国AI产业政策监控系统</span>
+      </span>
+    </a>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#/" data-nav="home">今日简报</a>
+      <a href="#/policies" data-nav="policies">政策库</a>
+      <a href="#/about" data-nav="about">数据说明</a>
+    </nav>
+    <details class="status-menu" id="status-menu">
+      <summary aria-haspopup="menu">数据状态</summary>
+      <div class="status-pop" role="menu">
+        <div class="status-meta" id="status-meta">—</div>
+        <a role="menuitem" href="#/pending">数据核验（待人工核验）</a>
+        <a role="menuitem" href="#/sources">数据来源与运行状态</a>
+      </div>
+    </details>
+  </div>
+</header>
+<main id="app" class="container">
+  <div class="loading">数据加载中…</div>
+</main>
+<footer class="footer">
+  <div class="footer-inner">
+    <span id="footer-meta">AI产业政策简报 · 静态只读快照 · LLM证据均来自政策原文，缺失即注明，不虚构</span>
+  </div>
+</footer>
+<script src="app.js?v=15"></script>
+</body>
+</html>

@@ -1,0 +1,323 @@
+# 监控地区清单（固定45个监控单元 + 中央）
+# 行政代码采用国家标准 GB/T 2260
+# monitored: 是否纳入监控（本阶段全部45个均为true；未列出的地区不监控）
+
+regions:
+  # ============ 中央（虚拟地区节点） ============
+  - region_id: CN
+    region_name: 中央
+    administrative_level: central
+    parent_region_id: null
+    administrative_code: "100000"
+    monitored: true
+
+  # ============ A. 31个省级行政区 ============
+  - region_id: BJ
+    region_name: 北京市
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "110000"
+    monitored: true
+  - region_id: TJ
+    region_name: 天津市
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "120000"
+    monitored: true
+  - region_id: HEB
+    region_name: 河北省
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "130000"
+    monitored: true
+  - region_id: SX
+    region_name: 山西省
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "140000"
+    monitored: true
+  - region_id: NMG
+    region_name: 内蒙古自治区
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "150000"
+    monitored: true
+  - region_id: LN
+    region_name: 辽宁省
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "210000"
+    monitored: true
+  - region_id: JL
+    region_name: 吉林省
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "220000"
+    monitored: true
+  - region_id: HLJ
+    region_name: 黑龙江省
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "230000"
+    monitored: true
+  - region_id: SH
+    region_name: 上海市
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "310000"
+    monitored: true
+  - region_id: JS
+    region_name: 江苏省
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "320000"
+    monitored: true
+  - region_id: ZJ
+    region_name: 浙江省
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "330000"
+    monitored: true
+  - region_id: AH
+    region_name: 安徽省
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "340000"
+    monitored: true
+  - region_id: FJ
+    region_name: 福建省
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "350000"
+    monitored: true
+  - region_id: JX
+    region_name: 江西省
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "360000"
+    monitored: true
+  - region_id: SD
+    region_name: 山东省
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "370000"
+    monitored: true
+  - region_id: HEN
+    region_name: 河南省
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "410000"
+    monitored: true
+  - region_id: HUB
+    region_name: 湖北省
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "420000"
+    monitored: true
+  - region_id: HUN
+    region_name: 湖南省
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "430000"
+    monitored: true
+  - region_id: GD
+    region_name: 广东省
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "440000"
+    monitored: true
+  - region_id: GX
+    region_name: 广西壮族自治区
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "450000"
+    monitored: true
+  - region_id: HAIN
+    region_name: 海南省
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "460000"
+    monitored: true
+  - region_id: CQ
+    region_name: 重庆市
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "500000"
+    monitored: true
+  - region_id: SC
+    region_name: 四川省
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "510000"
+    monitored: true
+  - region_id: GZ
+    region_name: 贵州省
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "520000"
+    monitored: true
+  - region_id: YN
+    region_name: 云南省
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "530000"
+    monitored: true
+  - region_id: XZ
+    region_name: 西藏自治区
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "540000"
+    monitored: true
+  - region_id: SNX
+    region_name: 陕西省
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "610000"
+    monitored: true
+  - region_id: GS
+    region_name: 甘肃省
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "620000"
+    monitored: true
+  - region_id: QH
+    region_name: 青海省
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "630000"
+    monitored: true
+  - region_id: NX
+    region_name: 宁夏回族自治区
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "640000"
+    monitored: true
+  - region_id: XJ
+    region_name: 新疆维吾尔自治区
+    administrative_level: province
+    parent_region_id: null
+    administrative_code: "650000"
+    monitored: true
+
+  # ============ B. 5个计划单列市 ============
+  - region_id: SZ
+    region_name: 深圳市
+    administrative_level: city
+    parent_region_id: GD
+    administrative_code: "440300"
+    monitored: true
+  - region_id: NB
+    region_name: 宁波市
+    administrative_level: city
+    parent_region_id: ZJ
+    administrative_code: "330200"
+    monitored: true
+  - region_id: QD
+    region_name: 青岛市
+    administrative_level: city
+    parent_region_id: SD
+    administrative_code: "370200"
+    monitored: true
+  - region_id: DL
+    region_name: 大连市
+    administrative_level: city
+    parent_region_id: LN
+    administrative_code: "210200"
+    monitored: true
+  - region_id: XM
+    region_name: 厦门市
+    administrative_level: city
+    parent_region_id: FJ
+    administrative_code: "350200"
+    monitored: true
+
+  # ============ C. 5个重点副省级城市 ============
+  - region_id: GZ2
+    region_name: 广州市
+    administrative_level: city
+    parent_region_id: GD
+    administrative_code: "440100"
+    monitored: true
+  - region_id: HZ
+    region_name: 杭州市
+    administrative_level: city
+    parent_region_id: ZJ
+    administrative_code: "330100"
+    monitored: true
+  - region_id: NJ
+    region_name: 南京市
+    administrative_level: city
+    parent_region_id: JS
+    administrative_code: "320100"
+    monitored: true
+  - region_id: WH
+    region_name: 武汉市
+    administrative_level: city
+    parent_region_id: HUB
+    administrative_code: "420100"
+    monitored: true
+  - region_id: CD
+    region_name: 成都市
+    administrative_level: city
+    parent_region_id: SC
+    administrative_code: "510100"
+    monitored: true
+
+  # ============ D. 4个重点地级市 ============
+  - region_id: SUZ
+    region_name: 苏州市
+    administrative_level: city
+    parent_region_id: JS
+    administrative_code: "320500"
+    monitored: true
+  - region_id: HEF
+    region_name: 合肥市
+    administrative_level: city
+    parent_region_id: AH
+    administrative_code: "340100"
+    monitored: true
+  - region_id: WX
+    region_name: 无锡市
+    administrative_level: city
+    parent_region_id: JS
+    administrative_code: "320200"
+    monitored: true
+  - region_id: CZ
+    region_name: 常州市
+    administrative_level: city
+    parent_region_id: JS
+    administrative_code: "320400"
+    monitored: true
+
+# 中央重点监控部门（department登记于数据库，来源见 policy_sources.yaml）
+central_departments:
+  - department_name: 中共中央、国务院
+    aliases: [国务院, 中共中央, 国务院办公厅, 中共中央办公厅]
+    department_type: central_policy
+  - department_name: 国家发展和改革委员会
+    aliases: [国家发展改革委, 发改委, 国家发改委]
+    department_type: functional
+  - department_name: 工业和信息化部
+    aliases: [工信部, 工业和信息化部办公厅]
+    department_type: functional
+  - department_name: 科学技术部
+    aliases: [科技部]
+    department_type: functional
+  - department_name: 财政部
+    aliases: [财政部办公厅]
+    department_type: functional
+  - department_name: 国家数据局
+    aliases: [国家数据局办公室]
+    department_type: functional
+  - department_name: 中央网信办
+    aliases: [国家网信办, 中央网络安全和信息化委员会办公室, 国家互联网信息办公室]
+    department_type: functional
+  - department_name: 中国人民银行
+    aliases: [央行, 人民银行, 中国人民银行办公厅]
+    department_type: financial
+  - department_name: 国家金融监督管理总局
+    aliases: [金融监管总局, 金监总局, 国家金融监督管理总局办公厅]
+    department_type: financial
+  - department_name: 中国证券监督管理委员会
+    aliases: [证监会, 中国证监会]
+    department_type: financial

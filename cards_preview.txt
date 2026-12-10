@@ -1,0 +1,1178 @@
+[dry-run] 日期=2026-11-12 目标=default（不联网，不记账）
+[dry-run] 新增A=1 B=1 待确认=5 失败来源=2 需人工=176
+[dry-run] 待发卡片 4 张：
+  - kind=daily_a items=1 fp=
+{
+ "schema": "2.0",
+ "header": {
+  "template": "blue",
+  "title": {
+   "tag": "plain_text",
+   "content": "AI政策日报 · A类直接相关"
+  },
+  "subtitle": {
+   "tag": "plain_text",
+   "content": "2026-11-12 · 展示 1 条"
+  }
+ },
+ "body": {
+  "elements": [
+   {
+    "tag": "column_set",
+    "margin": "0px 0px 2px 0px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "160px",
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "数据日期"
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "2026-11-12"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "column_set",
+    "margin": "0px 0px 2px 0px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "160px",
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "数据更新时间"
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "2026-11-12 12:04:52"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "column_set",
+    "margin": "0px 0px 2px 0px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "160px",
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "新增A类"
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "<font color='blue'>**1**</font>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "column_set",
+    "margin": "0px 0px 2px 0px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "160px",
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "新增B类"
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "<font color='turquoise'>**1**</font>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "column_set",
+    "margin": "0px 0px 2px 0px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "160px",
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "新增待确认候选"
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "<font color='orange'>**5**</font>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "column_set",
+    "margin": "0px 0px 2px 0px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "160px",
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "失败来源"
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "<font color='red'>2</font>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "column_set",
+    "margin": "0px 0px 2px 0px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "160px",
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "需人工检查"
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "<font color='red'>176</font>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "hr",
+    "margin": "6px 0px"
+   },
+   {
+    "tag": "markdown",
+    "content": "**福建省人民政府办公厅关于印发《福建省推动“人工智能+”行动方案（2026—2028年）》的通知** <text_tag color='blue'>high·直接相关</text_tag>"
+   },
+   {
+    "tag": "markdown",
+    "content": "地区:福建省－发文机关:国家互－发布日期:2026-11-12"
+   },
+   {
+    "tag": "markdown",
+    "content": "摘要:福建省政府办公厅印发2026—2028年“人工智能+”行动方案，部署AI赋能科研、产业、民生、治理，强化算力数据支撑并设立省人工智能产业基金。"
+   },
+   {
+    "tag": "markdown",
+    "content": "- 政策原文证据：加快建设我省国家算力互联互通区域节点，升级全省一体化算力资源公共服务平台，加快融入全国一体化算力网。推广算力租赁、服务采购等用算模式，提升算力资源集约化利用水平。支持各地创新“算力券”支持模式，依法依规扩大普惠算力补助范围。\n- 政策原文证据：优化生成式人工智能大模型备案服务和安全评估机制。鼓励开展多模态、智能体、具身智能、海洋遥感分析算法攻关。引导重点行业领域面向优势场景开发垂直模型，培育60个以上行业垂直模型"
+   },
+   {
+    "tag": "markdown",
+    "content": "领域:技术研发与创新支持、算力与基础设施、科技金融与产业支持、数据资源与AI安全治理；标签:大模型、智能算力、算力网络、算力券、行业大模型、产业基金；正文完整性:正文完整"
+   },
+   {
+    "tag": "action",
+    "actions": [
+     {
+      "tag": "button",
+      "text": {
+       "tag": "plain_text",
+       "content": "官方原文"
+      },
+      "url": "http://www.fujian.gov.cn/zwgk/zxwj/szfbgtwj/202611/t20261112_7248400.htm",
+      "type": "primary"
+     }
+    ]
+   },
+   {
+    "tag": "markdown",
+    "content": "<font color='grey'>中国AI产业政策监控系统 · 日报 · 2026-11-12</font>",
+    "text_size": "notation"
+   }
+  ]
+ }
+}
+  - kind=daily_b items=1 fp=
+{
+ "schema": "2.0",
+ "header": {
+  "template": "turquoise",
+  "title": {
+   "tag": "plain_text",
+   "content": "AI政策日报 · B类重要间接相关"
+  },
+  "subtitle": {
+   "tag": "plain_text",
+   "content": "2026-11-12 · 展示 1 条"
+  }
+ },
+ "body": {
+  "elements": [
+   {
+    "tag": "column_set",
+    "margin": "0px 0px 2px 0px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "160px",
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "数据日期"
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "2026-11-12"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "column_set",
+    "margin": "0px 0px 2px 0px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "160px",
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "数据更新时间"
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "2026-11-12 12:04:52"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "column_set",
+    "margin": "0px 0px 2px 0px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "160px",
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "新增A类"
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "<font color='blue'>**1**</font>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "column_set",
+    "margin": "0px 0px 2px 0px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "160px",
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "新增B类"
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "<font color='turquoise'>**1**</font>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "column_set",
+    "margin": "0px 0px 2px 0px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "160px",
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "新增待确认候选"
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "<font color='orange'>**5**</font>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "column_set",
+    "margin": "0px 0px 2px 0px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "160px",
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "失败来源"
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "<font color='red'>2</font>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "column_set",
+    "margin": "0px 0px 2px 0px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "160px",
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "需人工检查"
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "<font color='red'>176</font>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "hr",
+    "margin": "6px 0px"
+   },
+   {
+    "tag": "markdown",
+    "content": "**云南省人民政府办公厅关于印发《云南省中医药振兴发展“十五五”规划》的通知** <text_tag color='turquoise'>medium·重要间接相关</text_tag>"
+   },
+   {
+    "tag": "markdown",
+    "content": "地区:云南省－发文机关:科研院－发布日期:2026-11-11"
+   },
+   {
+    "tag": "markdown",
+    "content": "摘要:云南省印发中医药“十五五”规划，部署探索中医药+人工智能、中医智能辅助诊疗应用、高质量数据集建设、智慧中医医院等数智化赋能措施。"
+   },
+   {
+    "tag": "markdown",
+    "content": "- 政策原文证据：探索“中医药+人工智能”发展，推动中医智能辅助诊疗等技术应用，探索建立医疗机构中药饮片院内追溯体系，加快推进智慧中医医院、中医互联网医院建设。\n- 政策原文证据：推进各级中医医疗机构规范接入省级全民健康信息平台，促进中医药高质量数据集建设和数据安全合规流通利用。"
+   },
+   {
+    "tag": "markdown",
+    "content": "领域:数据资源与AI安全治理、AI+应用与技术扩散；标签:训练数据集；正文完整性:正文完整"
+   },
+   {
+    "tag": "action",
+    "actions": [
+     {
+      "tag": "button",
+      "text": {
+       "tag": "plain_text",
+       "content": "官方原文"
+      },
+      "url": "https://www.yn.gov.cn/zwgk/zcwj/zxwj/202611/t20261111_4383311.html",
+      "type": "primary"
+     }
+    ]
+   },
+   {
+    "tag": "markdown",
+    "content": "<font color='grey'>中国AI产业政策监控系统 · 日报 · 2026-11-12</font>",
+    "text_size": "notation"
+   }
+  ]
+ }
+}
+  - kind=daily_pending items=5 fp=
+{
+ "schema": "2.0",
+ "header": {
+  "template": "orange",
+  "title": {
+   "tag": "plain_text",
+   "content": "AI政策日报 · 待确认候选（高召回）"
+  },
+  "subtitle": {
+   "tag": "plain_text",
+   "content": "2026-11-12 · 展示 5 条"
+  }
+ },
+ "body": {
+  "elements": [
+   {
+    "tag": "column_set",
+    "margin": "0px 0px 2px 0px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "160px",
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "数据日期"
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "2026-11-12"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "column_set",
+    "margin": "0px 0px 2px 0px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "160px",
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "数据更新时间"
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "2026-11-12 12:04:52"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "column_set",
+    "margin": "0px 0px 2px 0px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "160px",
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "新增A类"
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "<font color='blue'>**1**</font>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "column_set",
+    "margin": "0px 0px 2px 0px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "160px",
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "新增B类"
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "<font color='turquoise'>**1**</font>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "column_set",
+    "margin": "0px 0px 2px 0px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "160px",
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "新增待确认候选"
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "<font color='orange'>**5**</font>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "column_set",
+    "margin": "0px 0px 2px 0px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "160px",
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "失败来源"
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "<font color='red'>2</font>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "column_set",
+    "margin": "0px 0px 2px 0px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "160px",
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "需人工检查"
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "<font color='red'>176</font>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "hr",
+    "margin": "6px 0px"
+   },
+   {
+    "tag": "markdown",
+    "content": "**广州市科学技术局关于组织开展广州市科技保险保费补助申报工作的通知** <text_tag color='orange'>待确认候选</text_tag>"
+   },
+   {
+    "tag": "markdown",
+    "content": "地区:广州市－发文机关:广州市－发布日期:未知"
+   },
+   {
+    "tag": "markdown",
+    "content": "初筛命中:标题命中强触发词\\[03\\]: 科技保险"
+   },
+   {
+    "tag": "markdown",
+    "content": "正文完整性:正文完整"
+   },
+   {
+    "tag": "action",
+    "actions": [
+     {
+      "tag": "button",
+      "text": {
+       "tag": "plain_text",
+       "content": "官方原文"
+      },
+      "url": "http://kjj.gz.gov.cn/xxgk/zwdt/tztg/wjgg/content/post_11097476.html",
+      "type": "primary"
+     }
+    ]
+   },
+   {
+    "tag": "hr",
+    "margin": "0px"
+   },
+   {
+    "tag": "markdown",
+    "content": "**关于征集科技成果转化及重点科技型企业（项目）融资需求的通知** <text_tag color='orange'>待确认候选</text_tag>"
+   },
+   {
+    "tag": "markdown",
+    "content": "地区:吉林省－发文机关:吉林省－发布日期:2026-02-13"
+   },
+   {
+    "tag": "markdown",
+    "content": "初筛命中:组合触发\\[03\\]: 科技型企业 × 融资（同一语义单元共现）"
+   },
+   {
+    "tag": "markdown",
+    "content": "正文完整性:正文完整"
+   },
+   {
+    "tag": "action",
+    "actions": [
+     {
+      "tag": "button",
+      "text": {
+       "tag": "plain_text",
+       "content": "官方原文"
+      },
+      "url": "https://kjt.jl.gov.cn/xwzx/tzgg/202602/t20260213_3677740.html",
+      "type": "primary"
+     }
+    ]
+   },
+   {
+    "tag": "hr",
+    "margin": "0px"
+   },
+   {
+    "tag": "markdown",
+    "content": "**上海市人民政府办公厅印发《关于优化上海市信用修复制度的实施方案》的通知** <text_tag color='orange'>待确认候选</text_tag>"
+   },
+   {
+    "tag": "markdown",
+    "content": "地区:上海市－发文机关:1.纠－发布日期:2026-10-27"
+   },
+   {
+    "tag": "markdown",
+    "content": "初筛命中:P1来源+政策性质文件(实施方案)，第六轮召回优先保留"
+   },
+   {
+    "tag": "markdown",
+    "content": "正文完整性:正文完整"
+   },
+   {
+    "tag": "action",
+    "actions": [
+     {
+      "tag": "button",
+      "text": {
+       "tag": "plain_text",
+       "content": "官方原文"
+      },
+      "url": "https://www.shanghai.gov.cn/zhengce/detail/76c12b579f2d4ebfb9dcdccb2f20673a",
+      "type": "primary"
+     }
+    ]
+   },
+   {
+    "tag": "hr",
+    "margin": "0px"
+   },
+   {
+    "tag": "markdown",
+    "content": "**关于公布2026年度吉林省“三区”人才支持计划科技人员专项计划选派人员名单的通知** <text_tag color='orange'>待确认候选</text_tag>"
+   },
+   {
+    "tag": "markdown",
+    "content": "地区:吉林省－发布日期:2026-11-11"
+   },
+   {
+    "tag": "markdown",
+    "content": "初筛命中:P2来源+申报/征集/专项类标题，送正文核验"
+   },
+   {
+    "tag": "markdown",
+    "content": "正文完整性:<font color='grey'>正文不完整</font>"
+   },
+   {
+    "tag": "action",
+    "actions": [
+     {
+      "tag": "button",
+      "text": {
+       "tag": "plain_text",
+       "content": "官方原文"
+      },
+      "url": "https://kjt.jl.gov.cn/xwzx/tzgg/202611/t20261111_3685618.html",
+      "type": "primary"
+     }
+    ]
+   },
+   {
+    "tag": "hr",
+    "margin": "0px"
+   },
+   {
+    "tag": "markdown",
+    "content": "**陕西省科学技术厅关于组织申报“三峡水运新通道数智增效”重点专项2026年度公开竞争项目的通知** <text_tag color='orange'>待确认候选</text_tag>"
+   },
+   {
+    "tag": "markdown",
+    "content": "地区:陕西省－发布日期:2026-11-11"
+   },
+   {
+    "tag": "markdown",
+    "content": "初筛命中:P2来源+申报/征集/专项类标题，送正文核验"
+   },
+   {
+    "tag": "markdown",
+    "content": "正文完整性:<font color='grey'>正文不完整</font>"
+   },
+   {
+    "tag": "action",
+    "actions": [
+     {
+      "tag": "button",
+      "text": {
+       "tag": "plain_text",
+       "content": "官方原文"
+      },
+      "url": "https://kjt.shaanxi.gov.cn/kjdt/tzgg/202611/t20261112_3724117.html",
+      "type": "primary"
+     }
+    ]
+   },
+   {
+    "tag": "markdown",
+    "content": "<font color='grey'>中国AI产业政策监控系统 · 日报 · 2026-11-12</font>",
+    "text_size": "notation"
+   }
+  ]
+ }
+}
+  - kind=daily_anomaly items=- fp=7c843380960fedc8
+{
+ "schema": "2.0",
+ "header": {
+  "template": "grey",
+  "title": {
+   "tag": "plain_text",
+   "content": "AI政策日报 · 采集异常摘要"
+  },
+  "subtitle": {
+   "tag": "plain_text",
+   "content": "2026-11-12 · 失败 2 · 零结果 0"
+  }
+ },
+ "body": {
+  "elements": [
+   {
+    "tag": "column_set",
+    "margin": "0px 0px 2px 0px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "160px",
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "数据日期"
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "2026-11-12"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "column_set",
+    "margin": "0px 0px 2px 0px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "160px",
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "数据更新时间"
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "2026-11-12 12:04:52"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "column_set",
+    "margin": "0px 0px 2px 0px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "160px",
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "新增A类"
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "<font color='blue'>**1**</font>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "column_set",
+    "margin": "0px 0px 2px 0px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "160px",
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "新增B类"
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "<font color='turquoise'>**1**</font>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "column_set",
+    "margin": "0px 0px 2px 0px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "160px",
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "新增待确认候选"
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "<font color='orange'>**5**</font>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "column_set",
+    "margin": "0px 0px 2px 0px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "160px",
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "失败来源"
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "<font color='red'>2</font>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "column_set",
+    "margin": "0px 0px 2px 0px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "160px",
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "需人工检查"
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "vertical_align": "top",
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "<font color='red'>176</font>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "hr",
+    "margin": "6px 0px"
+   },
+   {
+    "tag": "markdown",
+    "content": "**采集失败来源**"
+   },
+   {
+    "tag": "markdown",
+    "content": "- 西藏政府-政府总部文件：ProxyError: HTTPSConnectionPool(host='www.xizang.gov.cn', port=443): Max retries exceeded with url: /zwgk/xxfb/zbwj/ind…"
+   },
+   {
+    "tag": "markdown",
+    "content": "- source-None：续跑阶段统计: extracted=15 included=0 pending\\_class=0 review=4 merged=0 failed=1"
+   },
+   {
+    "tag": "markdown",
+    "content": "<font color='grey'>批次 #21 · 2026-11-12 12:00:06 · 状态 partial\\_failed</font>",
+    "text_size": "notation"
+   },
+   {
+    "tag": "markdown",
+    "content": "<font color='grey'>中国AI产业政策监控系统 · 异常摘要 · 2026-11-12</font>",
+    "text_size": "notation"
+   }
+  ]
+ }
+}

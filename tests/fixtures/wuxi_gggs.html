@@ -1,0 +1,377 @@
+<!doctype html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black" />
+<meta charset="utf-8">
+<title>公告公示-无锡市工业和信息化局</title>
+<meta name="SiteName" content="无锡市工业和信息化局"/>
+<meta name="SiteDomain" content="gxj.wuxi.gov.cn"/>
+<meta name="SiteIDCode" content="3202000005"/>
+
+<meta name="ColumnName" content="公告公示"/>
+<meta name="ColumnDescription" content="政府信息公开、工作动态、公告公示、政民互动、政务服务等" /> 
+<meta name="ColumnKeywords" content="信息公开，政策法规，法规解读，公告公示，互动交流" />
+<meta name="ColumnType" content="公告公示" />
+<link href="/static_2022/css/common.css" rel="stylesheet" type="text/css">
+<link href="/static_2022/css/index.css" rel="stylesheet" type="text/css">
+<link href="/static_2022/css/inner.css" rel="stylesheet" type="text/css">
+
+<script type="text/javascript" src="//www.wuxi.gov.cn/static_common/js/jquery.js"></script>
+<script type="text/javascript" src="//www.wuxi.gov.cn/static_common/js/jquery.tab.js"></script>
+<script type="text/javascript" src="//www.wuxi.gov.cn/static_common/js/jquery.SuperSlide.js"></script>
+<script type="text/javascript" src="//www.wuxi.gov.cn/static_common/js/jquery.touchSlider.js"></script>
+<script type="text/javascript" src="//www.wuxi.gov.cn/static_common/js/swiper.min.js"></script>
+<script type="text/javascript" src="//www.wuxi.gov.cn/static2016/js/checkLogin_t.js"></script>
+<script type="text/javascript" src="//www.wuxi.gov.cn/static2016/js/blue_ipv6.js"></script> 
+<script type="text/javascript" src="//www.wuxi.gov.cn/static_common/js/wbj_list.js"></script> 
+<script type="text/javascript" src="//www.wuxi.gov.cn/static_common/js/wzq_common.js"></script>  
+
+<script src="//wza.wuxi.gov.cn/wza/wza2.min.js?appid=wpnXCQirFyB3Csw"></script>
+<!-- 新检索JS -->
+<script src="//www.wuxi.gov.cn/static_common/js/wzq_search_common.js"></script>
+<script>
+var safeurlsstr = "gxj.wuxi.gov.cn";
+var elsemsg = "\n 您将离开“无锡市工业和信息化局”门户网站。您是否仍要继续？";
+</script>
+<script type="text/javascript" src="//www.wuxi.gov.cn/static_common/js/js_outsite.js"></script>
+
+<script type="text/javascript">
+  $(function() {
+    $("#channel_30").addClass("cur"); 
+  });
+
+  $(function(){
+    regClick_blue(new Object({"pageIndex":"1","pageCount":"20","pageSize":"15","indexpage":"/gggs/index.shtml","pagesID":"pages"}));
+  })
+</script>
+</head>
+
+<body>
+<script  type="text/javascript">  
+  var prePage = document.referrer;
+
+  String.prototype.Trim = function() 
+  { 
+    return this.replace(/(^\s*)|(\s*$)/g, ""); 
+  }
+
+  String.prototype.LTrim = function() 
+  { 
+    return this.replace(/(^\s*)/g, ""); 
+  } 
+
+  String.prototype.Rtrim = function() 
+  { 
+    return this.replace(/(\s*$)/g, "");   
+  }  
+
+  function isNull(str) { 
+    if (str == ""){ 
+      return true;
+    }  
+    var regu = "^[ ]+$"; 
+    var re = new RegExp(regu); 
+    return re.test(str); 
+  }
+
+  //处理头部的登录
+  function dealHeaderHtml() {
+  }
+
+  function _loadUserLoginInfo() {
+    var str = "";
+    str += '<span>欢迎访问无锡市工业和信息化局网站</span>';
+    if(checkLogin()) {
+
+      var loginUser = getLoginUser();
+      str += "<em>欢迎您："+ loginUser +"</em>";
+      str += '<ul class="userList">';
+      str += "<li><a href='/fzlm/hdjlgny/lxblgny/wdhx/index.shtml'>我的12345信件</a></li>";
+      str += "<li><a href='/fzlm/xxgkgny/ysqgk/wdysqgk/index.shtml'>我的依申请公开</a></li>";
+
+      str += "<li ><a target=\"_blank\" href='https://www.jszwfw.gov.cn/jsjis/front/modify/permodify_show.do'>修改个人信息</li>";
+      str += "<li ><a target=\"_blank\" href='https://www.jszwfw.gov.cn/jsjis/front/login/modifypwd_step1.do'>修改密码</li>"; 
+      str += "<li style=\"border:none\"><a href=\"javascript:loginOut();\">退出</a></li>";
+      str += "</ul>";
+
+    } else {
+      var localurl = encodeURIComponent(window.location.href);
+      str += '<em><a href="https://sso.wuxi.gov.cn/auth-center2/login.html?gotoUrl='+localurl+'" class="login" style="color: #fff;">用户登录</a></em>';
+    }
+    $("#loginHead").empty();
+    $("#loginHead").append(str);
+  }
+
+  $(document).ready(function(){
+    //dealHeaderHtml();
+    _loadUserLoginInfo();
+  });
+  //验证码
+
+  function selectFrom(iFirstValue, iLastValue) {
+    var iChoces = Math.abs(iLastValue - iFirstValue) + 1;
+    return Math.floor(Math.random() * iChoces + iFirstValue);
+  }
+</script>
+<script type="text/javascript">
+  function refocus(){     
+    var getquery=document.getElementById("query");
+    getquery.value="";
+    getquery.autocomplete="off";
+    getquery.focus(); 
+
+  }  
+  function reblur(){
+    var getquery=document.getElementById("query");
+    if (getquery.value==""){
+      getquery.value="请输入搜索关键字";	 
+    }
+  }   
+  String.prototype.trim=function(){
+    return this.replace(/(^\s*)|(\s*$)/g,"");
+  }
+
+  //站内提交方法
+  function sub(){
+    //必需，先将文本转换为utf-8
+    document.charset = "utf-8";	
+    var fixvalue = document.getElementById("query").value;
+    fixvalue = fixvalue.replace(/\~|\!|\*|\?|\^|\\|\(|\)|\[|\]|\+|\-|\:|\{|\}|\"/g,"");
+    var dst = "无锡市工业和信息化局";
+    if(fixvalue.trim()=="" || fixvalue.trim()=="请输入搜索关键字"){
+      document.getElementById("query").value = "";
+      alert("关键字不能为空！");
+      document.getElementById("query").focus();
+      return false;
+    }
+    else{
+      search_2024_wzq(encodeURIComponent(dst),encodeURIComponent(fixvalue),'');
+    }
+    //必需，最后将文本转换为gb2312
+    document.charset="gb2312"
+    return false;
+  }
+
+  //站内回车提交方法
+  function EnterSub(){
+    var len=arguments.length;
+    var event;
+    if(len==1){
+      event = arguments[0];
+    }
+    var evt = event ? event : (window.event ? window.event : null);
+    if (evt.keyCode == 13)    {
+      //必需，先将文本转换为utf-8
+      document.charset = "utf-8";	
+      var fixvalue = document.getElementById("query").value;
+      fixvalue = fixvalue.replace(/\~|\!|\*|\?|\^|\\|\(|\)|\[|\]|\+|\-|\:|\{|\}|\"/g,"");
+      var dst = "无锡市工业和信息化局";
+      if(fixvalue.trim()=="" || fixvalue.trim()=="请输入搜索关键字"){
+        document.getElementById("query").value = "";
+        alert("关键字不能为空！");
+        document.getElementById("query").focus();
+        return false;
+      }
+      else{
+        search_2024_wzq(encodeURIComponent(dst),encodeURIComponent(fixvalue),'');
+      }
+      document.charset="gb2312"
+      return false;
+    }
+  }
+</script>
+<script type="text/javascript">
+  var font = "t";
+  function jft() {
+    zh_tran(font);
+    if (font == "s")
+      font = "t"; 
+    else
+      font = "s";
+  }
+</script>
+<div class="top w100 clear">
+  <div class="w1160 mg-au clear">
+    <div class="fl por" id="loginHead"></div>
+    <div class="fr">
+      <ul>
+        <li><span class="ipv6" title="本站支持IPV6">IPV6</span></li>
+        <li><a href="javascript:void(0);" onclick="jft()">繁体版</a></li>
+      </ul>
+      <ul>
+        <!--<li class="red"><a class="old" href="#">长者版</a></li>-->
+        <li id="wza_head_li"><a href="javascript:void(0)" id="wza2-enable" title="无障碍浏览" class="wza">无障碍浏览</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+<div class="banner w100 clear te-ce">
+   <h1 class="logo"><a href="/index.shtml"><img alt="无锡市工业和信息化局" src="/static_2022/images/logo.png"></a></h1>
+   <form>
+      <div><input type="text" placeholder="请输入查询关键字" class="ip01" onFocus="return refocus();"  onkeydown="EnterSub(event);" onBlur="return reblur();" id="query"><input value="搜索" type="button" class="btn01"  name=""  onclick="javascript:sub();return false;"></div>
+   </form>
+</div>
+<div class="nav w100 clear">
+   <div class="w1200 mg-au clear">
+      <ul class="clear w100">
+         <li id="channel_1"><a href="/index.shtml">网站首页</a></li>
+         <li id="channel_63559"><a href="/zxzx/index.shtml" title="资讯中心">资讯中心</a></li>
+         <li><a href="/zfxxgk/index.shtml" target="_blank" title="政府信息公开">政府信息公开</a></li>
+         <li id="channel_69"><a href="/hdjl/index.shtml" title="互动交流">互动交流</a></li>
+         <li><a href="http://wx.jszwfw.gov.cn:7002/ipgs/ipgs/gotoWxQjdFwListZRR.do" target="_blank">政务服务</a></li>
+         <li id="channel_87"><a href="/ztzl/index.shtml" title="专题专栏">专题专栏</a></li>
+      </ul>
+   </div>
+</div>
+
+<div class="w1200 mg-au clear">
+<input type="hidden" id="rootId" value="公告公示"/>
+    <div class="location">当前位置：<a href="/index.shtml">首页</a><span>/</span><a href="/gggs/index.shtml">公告公示</a></div>
+    <div class="whitebox02 clear mgb40">
+    	<div class="sidemenu fl">
+        
+          	<h2 class="white"></h2>
+          
+                <dl>
+                   <dt >
+<a href="/gzdt/index.shtml" title="工作动态">工作动态</a>                   </dt>
+                </dl>
+                <dl>
+                   <dt >
+<a href="/zscd/index.shtml" title="政声传递">政声传递</a>                   </dt>
+                </dl>
+                <dl>
+                   <dt  class="on">
+<a href="/gggs/index.shtml" title="公告公示">公告公示</a>                   </dt>
+                </dl>
+        </div>
+        <div class="w910 fr">
+        	<ul class="list03 list03_sp">
+             <li>
+<a href="/doc/2026/10/13/4845311.shtml" target="_blank" title="关于公开征求《无锡市进一步支持“人工智能+”标杆城市建设的若干政策措施》意见建议的公告">关于公开征求《无锡市进一步支持“人工智能+”标杆城市建设的若干政策措施》意见建议的公告</a>             <span class="riqi fr">2026/10/13</span>
+             </li>
+             <li>
+<a href="/doc/2026/09/23/4845055.shtml" target="_blank" title="关于公开征求《无锡市关于支持工业企业实施技术改造的若干政策措施》意见建议的公告">关于公开征求《无锡市关于支持工业企业实施技术改造的若干政策措施》意见建议的公告</a>             <span class="riqi fr">2026/09/23</span>
+             </li>
+             <li>
+<a href="/doc/2026/10/12/4841208.shtml" target="_blank" title="关于2026年无锡市创新产品拟认定名单的公示">关于2026年无锡市创新产品拟认定名单的公示</a>             <span class="riqi fr">2026/10/12</span>
+             </li>
+             <li>
+<a href="/doc/2026/10/09/4840034.shtml" target="_blank" title="第七届江苏省工艺美术大师（名人）无锡市符合申报要求人员名单公示">第七届江苏省工艺美术大师（名人）无锡市符合申报要求人员名单公示</a>             <span class="riqi fr">2026/10/09</span>
+             </li>
+             <li>
+<a href="/doc/2026/10/08/4839244.shtml" target="_blank" title="关于发布2026年度无锡市推动工业领域设备更新政策申报指南及组织项目申报的通知">关于发布2026年度无锡市推动工业领域设备更新政策申报指南及组织项目申报的通知</a>             <span class="riqi fr">2026/10/08</span>
+             </li>
+             <li>
+<a href="/doc/2026/09/23/4835157.shtml" target="_blank" title="无锡市半导体行业协会负责人任职前公示">无锡市半导体行业协会负责人任职前公示</a>             <span class="riqi fr">2026/09/23</span>
+             </li>
+             <li>
+<a href="/doc/2026/09/22/4834772.shtml" target="_blank" title="2026年度无锡市民爆、船舶修造行业安全生产应急演练项目中标公示">2026年度无锡市民爆、船舶修造行业安全生产应急演练项目中标公示</a>             <span class="riqi fr">2026/09/22</span>
+             </li>
+             <li>
+<a href="/doc/2026/09/15/4831688.shtml" target="_blank" title="关于组织开展第七届江苏省工艺美术大师  （名人）申报推荐工作的通知">关于组织开展第七届江苏省工艺美术大师  （名人）申报推荐工作的通知</a>             <span class="riqi fr">2026/09/15</span>
+             </li>
+             <li>
+<a href="/doc/2026/09/10/4829640.shtml" target="_blank" title="2026年度无锡市民爆、船舶修造行业安全生产应急演练项目招标公告">2026年度无锡市民爆、船舶修造行业安全生产应急演练项目招标公告</a>             <span class="riqi fr">2026/09/10</span>
+             </li>
+             <li>
+<a href="/doc/2026/08/11/4816696.shtml" target="_blank" title="无锡市芯旗集成电路创新服务中心负责人任职前公示">无锡市芯旗集成电路创新服务中心负责人任职前公示</a>             <span class="riqi fr">2026/08/11</span>
+             </li>
+             <li>
+<a href="/doc/2026/08/10/4815933.shtml" target="_blank" title="2026年无锡市拟认定企业技术中心名单公示">2026年无锡市拟认定企业技术中心名单公示</a>             <span class="riqi fr">2026/08/10</span>
+             </li>
+             <li>
+<a href="/doc/2026/07/21/4808014.shtml" target="_blank" title="关于对《无锡市化工重点监测点认定管理 实施方案》公开征求意见的公告">关于对《无锡市化工重点监测点认定管理 实施方案》公开征求意见的公告</a>             <span class="riqi fr">2026/07/21</span>
+             </li>
+             <li>
+<a href="/doc/2026/07/20/4807524.shtml" target="_blank" title="社会组织负责人任职前公示">社会组织负责人任职前公示</a>             <span class="riqi fr">2026/07/20</span>
+             </li>
+             <li>
+<a href="/doc/2026/07/13/4804588.shtml" target="_blank" title="2026年度无锡市创新型中小企业评价（复核)拟推荐名单公示">2026年度无锡市创新型中小企业评价（复核)拟推荐名单公示</a>             <span class="riqi fr">2026/07/13</span>
+             </li>
+             <li>
+<a href="/doc/2026/06/10/4788770.shtml" target="_blank" title="无锡市电动车协会负责人任职前公示">无锡市电动车协会负责人任职前公示</a>             <span class="riqi fr">2026/06/10</span>
+             </li>
+            </ul>
+            <div class="list_page" id="pages"></div>
+        </div>
+    </div>
+</div>
+<script type="text/javascript" src="//www.wuxi.gov.cn/static2016/js/Traditionalconversion.js"></script>
+<div class="foot clear">
+  <p class="foot_info">
+    <a href="/fzlm/wzdt/index.shtml" target="_blank">网站地图</a><i>|</i>
+    <a href="/doc/2018/04/17/4775021.shtml" target="_blank">联系我们</a>
+  </p>
+  <p>无锡市工业和信息化局版权所有   无锡市工业和信息化局主办</p>
+  <p><a href="http://beian.miit.gov.cn" target="_blank">苏ICP备09024546号</a>&nbsp;&nbsp;<a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=32021102000707" target="_blank">公安备案号：32021102000707</a>&nbsp;&nbsp;网站标识码：3202000005</p>
+  <a href="https://bszs.conac.cn/sitename?method=show&id=08E095C5DCB72E06E053022819AC0239" target="_blank"><img class="foot1" src="/static_2022/images/logo_jgdw.png"></a>
+  <a href="https://zfwzgl.www.gov.cn/exposure/jiucuo.html?site_code=3202000005&url=https%3A%2F%2Fgxj.wuxi.gov.cn%2F" title="我为政府网站找错" target="_blank"><img class="foot2" alt="我为政府网站找错" src="//www.wuxi.gov.cn/static2016/images/jiucuo_2021.png"></a>
+</div>
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?c138aa617fd2c2aaebf7d3fc1c1c1cb4";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<script src="/static_2022/js/common.js"></script> 
+
+<script type="text/javascript" src="//www.wuxi.gov.cn/static_common/js/website_group_wza.js"></script>
+<script type="text/javascript" src="//www.wuxi.gov.cn/static_common/js/hotkeys.js"></script>
+<script type="text/javascript" src="//www.wuxi.gov.cn/static_common/js/jquery.cookies.js"></script>
+<script src="/static_older/older.js"></script> 
+<script>
+	$(function(){
+		$(".notice").slide({mainCell:".bd ul",autoPlay:true,effect:"leftMarquee",vis:3,interTime:20});
+	})
+</script> 
+
+<!--右侧悬浮导航/start-->
+<div class="floatR">
+   <ul class="te-ce clear bg_ff">
+      <!--<li><p class="flip"><img src="/static_2022/images/side01.png"></p><p>公众号</p>
+          <div><img src="/static_2022/images/weixin.jpg" style="width:180px"></div>
+      </li>-->
+      <li><p class="flip"><a href="https://wxsfj.wuxi.gov.cn/wxpf/" target="_blank"><img src="/static_2022/images/ico_wxpf.png"></a></p><p>无锡普法</p> </li>
+      <li class="backtoTop"><p class="flip"><a href="#"><img src="/static_2022/images/backtotop.gif"></a></p><p>回顶部</p></li>
+   </ul>
+</div>
+<!--右侧悬浮导航/end--> 
+
+<!--手机版导航/start-->
+<div class="menu-btn"></div>
+<div class="m-menu">
+   <dl>
+      <dt><a href="/index.shtml">网站首页</a></dt>
+   </dl>
+   <dl>
+      <dt><a href="">资讯中心</a></dt>  
+      <dd></dd>
+   </dl>
+   <dl>
+      <dt><a href="/zfxxgk/index.shtml" target="_blank">政府信息公开</a></dt>
+      <dd></dd>
+   </dl>
+   <dl>  
+      <dt><a href="/hdjl/index.shtml">互动交流</a></dt>
+      <dd></dd>
+   </dl>
+   <dl>
+     <dt>
+       <a href="http://wx.jszwfw.gov.cn:7002/ipgs/ipgs/gotoWxQjdFwListZRR.do" target="_blank">政务服务</a>
+     </dt>
+      <dd></dd>
+   </dl>
+   <dl>
+      <dt><a href="/ztzl/index.shtml">专题专栏</a></dt>
+   </dl>
+</div>
+<!--手机版导航/end--> 
+
+</body>
+</html>
