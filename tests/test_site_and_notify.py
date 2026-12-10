@@ -561,7 +561,9 @@ def test_targets_missing_file_raises():
 def test_gitignore_covers_local_secrets():
     gi = (ROOT / ".gitignore").read_text(encoding="utf-8")
     assert "feishu_targets.local.yaml" in gi
-    assert "data/notification_state.db" in gi
+    # 2026-12-10 迁移 GitHub：整个 data/ 目录被忽略（数据库经 data 分支
+    # 快照持久化，notification_state.db 含推送游标随快照回存，不进主分支）
+    assert "data/" in gi
 
 
 def test_notify_yaml_has_no_secrets():

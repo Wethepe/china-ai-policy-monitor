@@ -286,7 +286,9 @@ def build_daily_digest(items_a: list, items_b: list, *, generated_at: str = "",
 
     return {
         "schema": "2.0",
-        "config": {"update_multi": False},
+        # 注意：不放 config.update_multi——2026-12-10 实测该字段被当前
+        # 租户/客户端以 300302(卡片内容校验失败,外层230099)拒绝，且本卡片
+        # 无多人协作更新需求，删除后发送成功（见迁移诊断记录）。
         "header": {
             "template": HEADER_TEMPLATE_BLUE,
             "title": _plain_text(
