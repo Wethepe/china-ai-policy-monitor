@@ -16,14 +16,11 @@ card_limits:
   # anomaly: 10
 
 # 政策阅读站点地址：渲染为卡片底部唯一主按钮"打开AI产业政策简报"（{base}/#/）。
-# 当前为本机局域网地址（10.253.214.135，办公室网络内可访问）：
-# - 前提1：本机运行预览服务器：python -m http.server 8080 --directory data/policy_site
-#   （默认仅绑127.0.0.1；局域网访问需绑定0.0.0.0：
-#    python -m http.server 8080 --bind 0.0.0.0 --directory data/policy_site）
-# - 前提2：Windows防火墙放行8080入站（首次启动会弹窗允许）。
-# - IP由DHCP分配可能变化；换网络/重启后需用 ipconfig 复核并更新此处。
-# - 将来部署到公网/内网服务器后，替换为固定域名即可。
-site_base_url: "http://10.253.214.135:8080"
+# 站点已部署到 GitHub Pages（CI 每日重建），公网可达：
+#   https://wethepe.github.io/china-ai-policy-monitor/
+# 本地预览时可用 http://127.0.0.1:8080 覆盖（python -m http.server 8080
+# --directory data/policy_site）；此地址会出现在推送卡片按钮里，按需修改。
+site_base_url: "https://wethepe.github.io/china-ai-policy-monitor"
 
 # 政策数据库与通知状态库（通知状态独立记账，绝不写政策库）
 db_path: data/policies_live.db

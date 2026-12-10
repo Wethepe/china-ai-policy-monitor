@@ -1,4 +1,4 @@
-# 每日全自动运行：抓取 → LLM富化 → 重建静态站 → 发布 GitHub Pages → 数据库回存 data 分支
+# 每日全自动运行：抓取 → LLM富化 → 重建静态站 → 飞书推送 → 发布 GitHub Pages → 数据库回存 data 分支
 # 触发：每日 UTC 04:00（北京时间 12:00，与原 Windows 计划任务一致），支持手动触发
 name: daily
 
@@ -54,12 +54,21 @@ jobs:
           } > .env
           echo ".env 已生成（含 $(grep -c '=' .env) 项，值不打印）"
 
+      - name: 生成飞书目标配置（凭据经环境变量注入，文件只含目标定义）
+        env:
+          FEISHU_TARGETS_YAML: ${{ secrets.FEISHU_TARGETS_YAML }}
+        run: |
+          # 写到代码默认加载的 config/feishu_targets.local.yaml（CI一次性工作区，
+          # 凭据走 FEISHU_APP_ID/FEISHU_APP_SECRET 环境变量，此文件只含目标定义）
+          printf '%s\n' "$FEISHU_TARGETS_YAML" > config/feishu_targets.local.yaml
+          echo "feishu_targets.local.yaml 已生成（$(grep -c '  - id:' config/feishu_targets.local.yaml) 个目标）"
+
       - name: 恢复数据库（data 分支持久层）
         run: |
           mkdir -p data
           if git fetch origin data --depth=1 2>/dev/null; then
             git show origin/data:data/policies_live.db > data/policies_live.db
-            # 通知状态库可选（避免飞书重复推送的游标）
+            # 通知状态库（飞书防重复推送游标）
             git show origin/data:data/notification_state.db > data/notification_state.db 2>/dev/null \
               || echo "notification_state.db 不存在，跳过"
             echo "数据库已恢复：$(du -h data/policies_live.db | cut -f1)"
@@ -69,6 +78,17 @@ jobs:
 
       - name: 每日运行（扫描→正文→LLM富化→重建站点→推送候选）
         run: python -m src.cli daily
+
+      - name: 飞书推送（发今日卡片；无凭据时跳过）
+        env:
+          FEISHU_APP_ID: ${{ secrets.FEISHU_APP_ID }}
+          FEISHU_APP_SECRET: ${{ secrets.FEISHU_APP_SECRET }}
+        run: |
+          if [ -z "$FEISHU_APP_ID" ]; then
+            echo "未配置 FEISHU_APP_ID，跳过飞书推送"
+            exit 0
+          fi
+          python -m src.run_notify --send
 
       - name: 上传站点产物
         uses: actions/upload-pages-artifact@v3
